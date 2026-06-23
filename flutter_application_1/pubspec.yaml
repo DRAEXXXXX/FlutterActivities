@@ -1,0 +1,37 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  
+  # 1. ADDED THE ICON GENERATOR TOOL HERE
+  flutter_launcher_icons: ^0.13.1
+
+# 2. ADDED THE ICON CONFIGURATION HERE (At the root level)
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/MonteCarteIcon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # 3. UNCOMMENTED AND UPDATED THE ASSETS SECTION HERE
+  assets:
+    - assets/images/
